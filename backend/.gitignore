@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+venv/
+logs_*/
+.env
+*.db
+*.pyc
+uv.lock
